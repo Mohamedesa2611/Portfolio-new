@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Mohamed Esa</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a class="brand" href="index.html">Mohamed <span class="accent">Esa</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-toggle" aria-label="Open menu">☰</button>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero small">
+      <div class="container"><h1>Contact</h1><p class="lead">Let's discuss your project — contact me for a quote or consultation.</p></div>
+    </section>
+
+    <section class="contact container" aria-labelledby="contact-heading">
+      <div class="contact-grid">
+        <div class="contact-info card-glass">
+          <h2>Contact Info</h2>
+          <p><strong>Location:</strong> Tirunelveli, Tamil Nadu</p>
+          <p><strong>Phone:</strong> <a href="tel:+919787780592">+91 97877 80592</a></p>
+          <p><strong>Email:</strong> <a href="mailto:mohamedesa2611@gmail.com">mohamedesa2611@gmail.com</a></p>
+          <p>Feel free to message with project details and timeline.</p>
+        </div>
+
+        <form id="contactForm" class="contact-form" novalidate aria-labelledby="contact-heading">
+          <h2>Send a Message</h2>
+          <label for="name">Name</label>
+          <input id="name" name="name" required minlength="2" placeholder="Your name">
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required placeholder="you@mail.com">
+
+          <label for="subject">Subject</label>
+          <input id="subject" name="subject" required placeholder="Project, quote, etc.">
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required placeholder="Tell me about your project"></textarea>
+
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <div id="formMessage" class="form-message" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year6"></span> Mohamed Esa</div>
+      <div>Phone: <a href="tel:+919787780592">+91 97877 80592</a></div>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

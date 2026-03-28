@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio — Mohamed Esa</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a class="brand" href="index.html">Mohamed <span class="accent">Esa</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-toggle" aria-label="Open menu">☰</button>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html" class="active">Portfolio</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero small">
+      <div class="container"><h1>Portfolio</h1><p class="lead">Responsive gallery with category filters and lightbox.</p></div>
+    </section>
+
+    <section class="portfolio container">
+      <div class="filters">
+        <button data-filter="all" class="active">All</button>
+        <button data-filter="poster">Posters</button>
+        <button data-filter="banner">Banners</button>
+        <button data-filter="card">Visiting Cards</button>
+        <button data-filter="brochure">Brochures</button>
+        <button data-filter="social">Social Media</button>
+      </div>
+
+      <div class="gallery-grid gallery-full" id="portfolioGrid">
+        <!-- several SVG placeholders to simulate real work -->
+        <a href="#" class="gallery-item" data-type="poster" data-title="Vibrant Poster">
+          <svg viewBox="0 0 400 300" role="img"><rect width="100%" height="100%" rx="12" fill="#4e54c8"/><text x="50%" y="50%" fill="#fff" font-family="Poppins, sans-serif" font-size="18" text-anchor="middle" dominant-baseline="middle">Vibrant Poster</text></svg>
+          <div class="overlay">Vibrant Poster</div>
+        </a>
+        <a href="#" class="gallery-item" data-type="banner" data-title="Festival Banner">
+          <svg viewBox="0 0 400 300" role="img"><rect width="100%" height="100%" rx="12" fill="#ff6a88"/><text x="50%" y="50%" fill="#fff" font-family="Poppins, sans-serif" font-size="18" text-anchor="middle" dominant-baseline="middle">Festival Banner</text></svg>
+          <div class="overlay">Festival Banner</div>
+        </a>
+        <a href="#" class="gallery-item" data-type="card" data-title="Minimal Visiting Card">
+          <svg viewBox="0 0 400 300" role="img"><rect width="100%" height="100%" rx="12" fill="#2b5876"/><text x="50%" y="50%" fill="#fff" font-family="Poppins, sans-serif" font-size="18" text-anchor="middle" dominant-baseline="middle">Visiting Card</text></svg>
+          <div class="overlay">Minimal Visiting Card</div>
+        </a>
+        <a href="#" class="gallery-item" data-type="brochure" data-title="Corporate Brochure">
+          <svg viewBox="0 0 400 300" role="img"><rect width="100%" height="100%" rx="12" fill="#00b09b"/><text x="50%" y="50%" fill="#fff" font-family="Poppins, sans-serif" font-size="18" text-anchor="middle" dominant-baseline="middle">Corporate Brochure</text></svg>
+          <div class="overlay">Corporate Brochure</div>
+        </a>
+        <a href="#" class="gallery-item" data-type="social" data-title="Instagram Post">
+          <svg viewBox="0 0 400 300" role="img"><rect width="100%" height="100%" rx="12" fill="#833ab4"/><text x="50%" y="50%" fill="#fff" font-family="Poppins, sans-serif" font-size="18" text-anchor="middle" dominant-baseline="middle">Instagram Post</text></svg>
+          <div class="overlay">Instagram Post</div>
+        </a>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year4"></span> Mohamed Esa</div>
+      <div>Contact: <a href="mailto:mohamedesa2611@gmail.com">mohamedesa2611@gmail.com</a></div>
+    </div>
+  </footer>
+
+  <div id="lightbox2" class="lightbox" aria-hidden="true">
+    <button class="lb-close" aria-label="Close">✕</button>
+    <div class="lb-content" role="dialog" aria-modal="true"></div>
+  </div>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

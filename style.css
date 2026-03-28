@@ -1,0 +1,121 @@
+/* style.css
+   Modern, responsive, designer portfolio styles
+   - Mobile-first approach
+   - Uses CSS variables for theming
+   - Includes glassmorphism, gradients and smooth animations
+*/
+:root{
+  --bg:#0f1724; /* dark background */
+  --card:#0f1724;
+  --muted:#9aa4b2;
+  --accent1:#6a11cb;
+  --accent2:#2575fc;
+  --glass: rgba(255,255,255,0.04);
+  --glass-2: rgba(255,255,255,0.03);
+  --radius:14px;
+  --max-width:1100px;
+  --accent-grad: linear-gradient(135deg,var(--accent1),var(--accent2));
+}
+
+*{box-sizing:border-box}
+html{font-family:Poppins, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; font-size:16px; scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1200px 800px at 10% 10%, rgba(99,102,241,0.06), transparent), var(--bg); color:#e6eef8; -webkit-font-smoothing:antialiased}
+.container{max-width:var(--max-width);margin:0 auto;padding:1.25rem}
+.site-header{position:sticky;top:0;z-index:50;background:linear-gradient(180deg, rgba(15,23,36,0.6), rgba(15,23,36,0.35));backdrop-filter: blur(6px); border-bottom:1px solid rgba(255,255,255,0.02)}
+.nav-container{display:flex;align-items:center;justify-content:space-between;padding:.75rem 0}
+.brand{font-weight:700;color:#fff;text-decoration:none}
+.brand .accent{background:var(--accent-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.main-nav{position:relative}
+.nav-toggle{background:none;border:none;color:var(--muted);font-size:1.25rem;display:inline-block}
+.nav-links{list-style:none;margin:0;padding:0;display:flex;gap:1rem}
+.nav-links a{color:var(--muted);text-decoration:none;padding:.5rem .6rem;border-radius:8px}
+.nav-links a.active, .nav-links a:hover{color:#fff;background:rgba(255,255,255,0.02)}
+
+/* HERO */
+.hero{position:relative;padding:3rem 0;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:linear-gradient(120deg, rgba(106,17,203,0.12), rgba(37,117,252,0.08));opacity:.9;mix-blend-mode:screen}
+.hero-inner{display:grid;gap:1.25rem;grid-template-columns:1fr;align-items:center}
+.hero-content h1{font-size:2rem;margin:0}
+.title{color:var(--muted);margin:.25rem 0 1rem;font-weight:600}
+.tagline{font-style:italic;color:#dbeafe;margin-bottom:1rem}
+.hero-cta .btn{margin-right:.5rem}
+.hero-stats{display:flex;gap:1rem;list-style:none;padding:0;margin-top:1rem}
+.hero-stats li{color:var(--muted)}
+.hero-visual{margin-top:1rem}
+.mockup{width:320px;height:200px;border-radius:12px;box-shadow:0 10px 30px rgba(10,10,20,0.5);overflow:hidden}
+
+/* sections */
+.section-header{text-align:left;margin-bottom:1rem}
+.section-header h2{margin:0 0 .5rem}
+.about-preview .about-grid{display:grid;grid-template-columns:1fr;gap:1rem}
+.about-counters{display:flex;gap:2rem;align-items:center}
+.counter{font-size:1.75rem;font-weight:700}
+.counter-labels{list-style:none;margin:0;padding:0;color:var(--muted);display:flex;gap:2rem}
+
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.service-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:1rem;border-radius:12px;box-shadow:0 6px 20px rgba(2,6,23,0.6);transition:transform .35s ease, box-shadow .35s ease}
+.service-card:hover{transform:translateY(-6px);box-shadow:0 12px 30px rgba(2,6,23,0.8)}
+.service-card .icon{font-size:1.6rem;margin-bottom:.5rem}
+
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.gallery-item{position:relative;display:block;border-radius:10px;overflow:hidden;box-shadow:0 8px 30px rgba(5,8,20,0.6);transition:transform .3s ease}
+.gallery-item:hover{transform:translateY(-6px)}
+.gallery-item svg{display:block;width:100%;height:150px}
+.overlay{position:absolute;left:0;right:0;bottom:0;padding:.75rem;background:linear-gradient(180deg,transparent,rgba(0,0,0,0.45));color:#fff;text-align:center}
+.center{text-align:center;margin-top:1rem}
+
+/* Testimonials */
+.testimonials{padding:1rem 0}
+.testimonials-slider{position:relative}
+.testimonial{display:none;padding:1rem;background:linear-gradient(90deg, rgba(255,255,255,0.02), transparent);border-radius:10px}
+.testimonial.active{display:block}
+.slider-controls{position:absolute;right:0;top:0}
+
+/* Contact */
+.contact-grid{display:grid;gap:1rem}
+.contact-info, .contact-form{padding:1rem;border-radius:12px;background:var(--glass)}
+.contact-form label{display:block;margin-top:.5rem;color:var(--muted)}
+.contact-form input, .contact-form textarea{width:100%;padding:.6rem;border-radius:8px;border:none;background:rgba(255,255,255,0.02);color:#fff;margin-top:.25rem}
+.form-message{margin-top:.6rem;color:#c3f7d8}
+
+/* Footer */
+.site-footer{padding:1rem 0;border-top:1px solid rgba(255,255,255,0.02);color:var(--muted);margin-top:2rem}
+.footer-inner{display:flex;justify-content:space-between;gap:1rem}
+
+/* Lightbox */
+.lightbox{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(2,6,23,0.8);z-index:90;opacity:0;pointer-events:none;transition:opacity .25s ease}
+.lightbox[aria-hidden="false"]{opacity:1;pointer-events:auto}
+.lb-content{max-width:900px;width:95%;max-height:80%;overflow:auto}
+.lb-close{position:absolute;top:20px;right:20px;background:none;border:none;color:#fff;font-size:1.5rem}
+
+/* small helpers */
+.center{text-align:center}
+.btn{display:inline-block;padding:.6rem 1rem;border-radius:10px;text-decoration:none;color:#fff;font-weight:600}
+.btn-primary{background:var(--accent-grad);box-shadow:0 8px 20px rgba(37,117,252,0.12)}
+.btn-outline{border:1px solid rgba(255,255,255,0.06);background:transparent;color:#fff}
+.card-glass{background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));padding:1rem;border-radius:12px}
+
+/* larger screens */
+@media(min-width:760px){
+  .hero-inner{grid-template-columns:1fr 360px}
+  .gallery-item svg{height:180px}
+  .about-preview .about-grid{grid-template-columns:1fr 320px;align-items:center}
+  .services-grid{grid-template-columns:repeat(3,1fr)}
+  .contact-grid{grid-template-columns:360px 1fr}
+}
+
+@media(min-width:1000px){
+  .gallery-item svg{height:220px}
+}
+
+/* Accessibility focus styles */
+a:focus, button:focus, input:focus, textarea:focus{outline:3px solid rgba(99,102,241,0.3);outline-offset:3px}
+
+/* Animations */
+.counter, .skill-bar{transition:width 1s ease}
+.skill-bar{display:inline-block;height:10px;background:linear-gradient(90deg,var(--accent1),var(--accent2));border-radius:8px;width:0}
+
+/* Utility */
+.lead{color:var(--muted);margin-top:.4rem}
+
+/* end of file */
